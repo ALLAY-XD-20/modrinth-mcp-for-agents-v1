@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "modrinth": {
+      "url": "https://modrinth-mcp-for-agents.vercel.app/mcp",
+      "headers": {
+        "x-api-key": "${env:MODRINTH_TOKEN}"
+      }
+    }
+  }
+}

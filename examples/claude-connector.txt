@@ -1,0 +1,8 @@
+Claude app custom connector
+Server URL: https://modrinth-mcp-for-agents.vercel.app/mcp
+Name: Modrinthmcp MCP
+Sign-in method: API key
+Send as: x-api-key
+API key value: YOUR_OWN_MODRINTH_TOKEN (no Bearer prefix)
+Note: Do NOT use Custom header X-Modrinth-Token in Claude — it is not an approved header name there. The server treats x-api-key as your Modrinth token. Also accepted from other clients: api-key, x-api-token, x-auth-token, Authorization (raw or Bearer), legacy X-Modrinth-Token.
+Read-only alternative: No sign-in
